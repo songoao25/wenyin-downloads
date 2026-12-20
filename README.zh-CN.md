@@ -1,5 +1,13 @@
 # 文隐下载
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/songoao25/wenyin-downloads)](https://github.com/songoao25/wenyin-downloads/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/songoao25/wenyin-downloads)](https://github.com/songoao25/wenyin-downloads/forks)
+[![Last commit](https://img.shields.io/github/last-commit/songoao25/wenyin-downloads)](https://github.com/songoao25/wenyin-downloads/commits)
+[![Issues](https://img.shields.io/github/issues/songoao25/wenyin-downloads)](https://github.com/songoao25/wenyin-downloads/issues)
+
+[English](README.md) | **简体中文**
+
 文隐是一款本机 macOS 应用：把文书交给 AI 之前，先在本机识别并替换敏感信息。这个公开仓库只分发安装包，应用源码不公开。
 
 ## 下载

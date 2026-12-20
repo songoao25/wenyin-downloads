@@ -1,5 +1,13 @@
 # Wenyin downloads
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/songoao25/wenyin-downloads)](https://github.com/songoao25/wenyin-downloads/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/songoao25/wenyin-downloads)](https://github.com/songoao25/wenyin-downloads/forks)
+[![Last commit](https://img.shields.io/github/last-commit/songoao25/wenyin-downloads)](https://github.com/songoao25/wenyin-downloads/commits)
+[![Issues](https://img.shields.io/github/issues/songoao25/wenyin-downloads)](https://github.com/songoao25/wenyin-downloads/issues)
+
+**English** | [简体中文](README.zh-CN.md)
+
 Wenyin is a local macOS app that redacts sensitive information before a document is shared with AI. This public repository distributes installers only; the application source is private.
 
 ## Download
