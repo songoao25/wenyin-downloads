@@ -6,6 +6,7 @@
 [![Last commit](https://img.shields.io/github/last-commit/songoao25/wenyin-downloads)](https://github.com/songoao25/wenyin-downloads/commits)
 [![Issues](https://img.shields.io/github/issues/songoao25/wenyin-downloads)](https://github.com/songoao25/wenyin-downloads/issues)
 [![Bilingual](https://img.shields.io/badge/Languages-English%20%7C%20%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-blue.svg)](README.md)
+[![GitHub release downloads](https://img.shields.io/github/downloads/songoao25/wenyin-downloads/total)](https://github.com/songoao25/wenyin-downloads/releases)
 
 [English](README.md) | **简体中文**
 
