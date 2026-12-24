@@ -39,8 +39,8 @@
 - **没有发布链**（`release-please.yml`、`publish-npm.yml`、`verify-npm-release.yml`、
   `auto-merge-own.yml`）：发布是把 DMG 人工上传到 Releases，版本号跟随私有源码仓库的
   `VERSION` / `BUILD_NUMBER`；本仓库不发 npm。
-- **没有 `LICENSE`**：分发的是闭源商业软件的安装包，权利保留（All Rights Reserved）；
-  标准要求 LICENSE 一条在这里豁免。
+- **`LICENSE` 为 All Rights Reserved**：分发的是闭源商业软件的安装包，权利保留；
+  本仓库不是开源仓库，不采用开源协议。
 - **没有 `CHANGELOG.md`**：版本变化写在 Releases 说明里，读者从下载页看。
 - **没有 `docs/`**：仓库只有两份 README，尚不需要单独的用户文档目录。
 
